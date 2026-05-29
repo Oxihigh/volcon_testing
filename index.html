@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volcon+ | Powered by Good Deeds Day</title>
+    <meta name="description"
+        content="Volcon+ is a high-energy gathering of changemakers, volunteer leaders, and visionaries from across India and Asia. Together, we’ll spark bold ideas, build meaningful connections, and co-create fresh approaches to resilient, inclusive communities—all powered by volunteering.">
+    <link rel="icon" href="https://volcon.in/wp-content/uploads/2023/08/cropped-volcon_logo-32x32.png" sizes="32x32" />
+
+    <!-- External stylesheet -->
+    <link rel="stylesheet" href="index.css">
+
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Glowing backdrop decorations -->
+    <div class="glow-orb glow-blue" style="top: -100px; left: -100px;"></div>
+    <div class="glow-orb glow-yellow" style="top: 400px; right: -50px;"></div>
+    <div class="glow-orb glow-blue" style="bottom: 500px; left: 10%;"></div>
+
+    <!-- Navigation Header -->
+    <header id="header">
+        <div class="container nav-container">
+            <a href="#" class="logo-wrapper">
+                <img src="images/volcon_logo.png" alt="Volcon Logo" class="logo-img">
+                <span class="logo-text">Volcon<span class="logo-plus">+</span></span>
+            </a>
+
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#" class="nav-link active" onclick="closeMenu()">Home</a></li>
+                <li><a href="#about" class="nav-link" onclick="closeMenu()">About</a></li>
+                <li><a href="#cities" class="nav-link" onclick="closeMenu()">Cities</a></li>
+                <li><a href="#tickets" class="nav-link" onclick="closeMenu()">Tickets</a></li>
+                <li><a href="#agenda" class="nav-link" onclick="closeMenu()">Agenda</a></li>
+                <li><a href="#faqs" class="nav-link" onclick="closeMenu()">FAQs</a></li>
+                <li><a href="#tickets" class="btn btn-primary" onclick="closeMenu()">Register</a></li>
+            </ul>
+
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <div class="hero-tag">
+                    <i class="fa-solid fa-sparkles"></i> The Road to <span>I Y V 2026</span>
+                </div>
+                <h1>Volcon<span class="logo-plus">+</span> <br><span class="plus-gradient">Is Back</span></h1>
+                <p>
+                    A high-energy gathering of changemakers, volunteer leaders, and visionaries from across India and
+                    Asia. Together, we’ll spark bold ideas, build meaningful connections, and co-create fresh approaches
+                    to resilient, inclusive communities—all powered by volunteering.
+                </p>
+                <div class="hero-actions">
+                    <a href="#tickets" class="btn btn-primary btn-accent">Book Tickets</a>
+                    <a href="#about" class="btn btn-outline">Explore Editions</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <img src="images/volcon +.png" alt="Volcon+ Logo" class="hero-logo-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- Bangalore Flagship vs Volcon+ Section -->
+    <section class="section" id="about" style="border-top: 1px solid var(--border-color);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Understanding Volcon</span>
+                <h2 class="section-title">One Movement, Two Formats</h2>
+                <p>Volcon expands the conversation on volunteering across India. See how our national flagship and
+                    regional events compare.</p>
+            </div>
+
+            <div class="about-comparison">
+                <!-- Flagship Card -->
+                <div class="about-card">
+                    <span class="card-badge" style="background: var(--primary-blue);">Flagship</span>
+                    <h3><i class="fa-solid fa-building-ngo"></i> Volcon</h3>
+                    <p>
+                        Our flagship event stands as India's largest volunteering conference. A
+                        multi-day national summit bringing together stakeholders from all over Asia.
+                    </p>
+                    <ul class="features-list">
+                        <li><i class="fa-solid fa-check"></i> 2-Day Complete Conference Experience</li>
+                        <li><i class="fa-solid fa-check"></i> Over 500+ National NGO & CSR Leaders</li>
+                        <li><i class="fa-solid fa-check"></i> Multi-Track Panels & Keynote Seminars</li>
+                        <li><i class="fa-solid fa-check"></i> National Volunteerism Excellence Awards</li>
+                    </ul>
+                </div>
+
+                <!-- Volcon+ Card -->
+                <div class="about-card featured">
+                    <span class="card-badge">Edition</span>
+                    <h3><i class="fa-solid fa-location-crosshairs"></i> Volcon+ Regional</h3>
+                    <p>
+                        A high-energy, localized mini-version of Volcon designed to spark ideas and mobilize
+                        changemakers directly inside regional tier cities throughout the year.
+                    </p>
+                    <ul class="features-list">
+                        <li><i class="fa-solid fa-circle-check" style="color: var(--accent-yellow);"></i> Curated 1-Day
+                            Intensive Session</li>
+                        <li><i class="fa-solid fa-circle-check" style="color: var(--accent-yellow);"></i> Morning
+                            lightning talks & Afternoon workshops</li>
+                        <li><i class="fa-solid fa-circle-check" style="color: var(--accent-yellow);"></i> Powered by
+                            Good Deeds Day (GDD)</li>
+                        <li><i class="fa-solid fa-circle-check" style="color: var(--accent-yellow);"></i> Intense
+                            localized networking & ecosystem map</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Highlight Cities Section -->
+    <section class="section" id="cities"
+        style="background: var(--bg-dark-secondary); border-top: 1px solid var(--border-color);">
+        <div class="glow-orb glow-yellow" style="bottom: -100px; left: -100px;"></div>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Roadshow Cities</span>
+                <h2 class="section-title">Volcon+ Tour Calendar</h2>
+                <p>Bringing the spirit of volunteering directly to your city. Select your nearest location to view
+                    details and book your spots.</p>
+            </div>
+
+            <div class="cities-grid">
+                <!-- Mumbai -->
+                <div class="city-card">
+                    <div class="city-name">Mumbai</div>
+                    <div class="city-info-item">
+                        <i class="fa-solid fa-calendar"></i>
+                        <div>
+                            <span>Saturday, June 20, 2026</span>
+                            <p>9:30 AM – 5:30 PM</p>
+                        </div>
+                    </div>
+                    <div class="city-info-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <span>Parle, Vile Parle</span>
+                            <p>Mumbai, Maharashtra</p>
+                        </div>
+                    </div>
+                    <div class="city-actions">
+                        <a href="https://maps.google.com/?q=Vile+Parle+Mumbai" target="_blank"
+                            class="btn btn-outline"><i class="fa-solid fa-map"></i> Maps</a>
+                        <button onclick="openBookingModal('mumbai')" class="btn btn-primary">Register</button>
+                    </div>
+                </div>
+
+                <!-- Chennai -->
+                <div class="city-card">
+                    <div class="city-name">Chennai</div>
+                    <div class="city-info-item">
+                        <i class="fa-solid fa-calendar"></i>
+                        <div>
+                            <span>Saturday, June 27, 2026</span>
+                            <p>9:30 AM – 5:30 PM</p>
+                        </div>
+                    </div>
+                    <div class="city-info-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <span>WeWork, Guindy</span>
+                            <p>Chennai, Tamil Nadu</p>
+                        </div>
+                    </div>
+                    <div class="city-actions">
+                        <a href="https://maps.google.com/?q=WeWork+Guindy+Chennai" target="_blank"
+                            class="btn btn-outline"><i class="fa-solid fa-map"></i> Maps</a>
+                        <button onclick="openBookingModal('chennai')" class="btn btn-primary">Register</button>
+                    </div>
+                </div>
+
+                <!-- Hyderabad -->
+                <div class="city-card">
+                    <div class="city-name">Hyderabad</div>
+                    <div class="city-info-item">
+                        <i class="fa-solid fa-calendar"></i>
+                        <div>
+                            <span>Friday, July 17, 2026</span>
+                            <p>9:30 AM – 5:30 PM</p>
+                        </div>
+                    </div>
+                    <div class="city-info-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <span>Salesforce Office</span>
+                            <p>Hyderabad, Telangana</p>
+                        </div>
+                    </div>
+                    <div class="city-actions">
+                        <a href="https://maps.google.com/?q=Salesforce+Office+Hyderabad" target="_blank"
+                            class="btn btn-outline"><i class="fa-solid fa-map"></i> Maps</a>
+                        <button onclick="openBookingModal('hyderabad')" class="btn btn-primary">Register</button>
+                    </div>
+                </div>
+
+                <!-- Patna (Placeholder/Coming Soon) -->
+                <div class="city-card placeholder">
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+                    <div class="city-name"
+                        style="background: none; -webkit-text-fill-color: var(--text-muted); color: var(--text-muted);">
+                        Patna</div>
+                    <p style="color: var(--text-muted); font-size: 0.95rem; max-width: 250px;">
+                        Dates, venue, and registration links for Patna edition will be announced soon. Stay tuned!
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ticketing & Passes Section -->
+    <section class="section" id="tickets" style="border-top: 1px solid var(--border-color);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Registrations</span>
+                <h2 class="section-title">Select Your Pass</h2>
+                <p>Register as an NGO Delegate or Corporate Partner. Select your target city from the card dropdown to
+                    load details.</p>
+            </div>
+
+            <div class="tickets-container">
+                <!-- NGO Pass Card -->
+                <div class="ticket-card premium-ngo">
+                    <div class="ticket-header">
+                        <div class="ticket-type">NGO Category</div>
+                        <h3 class="ticket-title">NGO Delegate Pass</h3>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.5rem;">
+                            For NGOs, social enterprises, student clubs, and volunteer managers.
+                        </p>
+                    </div>
+                    <ul class="ticket-features">
+                        <li><i class="fa-solid fa-circle-check"></i> Access to all Morning Lightning Talks by Asia's
+                            visionaries</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Entry to Good Deeds Day regional capacity building
+                            workshops</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Networking lunch & collaborative ecosystem
+                            networking slots</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Good Deeds Day campaign toolkit & regional launch
+                            guide</li>
+                    </ul>
+                    <div class="ticket-btn-wrapper">
+                        <select class="city-select-dropdown" id="ngo-city-select">
+                            <option value="mumbai">Mumbai — June 20</option>
+                            <option value="chennai">Chennai — June 27</option>
+                            <option value="hyderabad">Hyderabad — July 17</option>
+                        </select>
+                        <button onclick="bookSelectTicket('ngo')" class="btn btn-accent btn-primary"
+                            style="background: linear-gradient(135deg, var(--accent-yellow) 0%, #ff8c00 100%);">Register
+                            as NGO</button>
+                    </div>
+                </div>
+
+                <!-- Corporate Pass Card -->
+                <div class="ticket-card premium-corporate">
+                    <div class="ticket-header">
+                        <div class="ticket-type">Corporate Category</div>
+                        <h3 class="ticket-title">Corporate Partner Pass</h3>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.5rem;">
+                            For Corporate CSR heads, HR managers, foundations, and social professionals.
+                        </p>
+                    </div>
+                    <ul class="ticket-features">
+                        <li><i class="fa-solid fa-circle-check" style="color: var(--accent-cyan);"></i> Premium seating
+                            for Morning Talks</li>
+                        <li><i class="fa-solid fa-circle-check" style="color: var(--accent-cyan);"></i> Entry to
+                            Corporate volunteering alignment track</li>
+                        <li><i class="fa-solid fa-circle-check" style="color: var(--accent-cyan);"></i> Networking lunch
+                            & roundtable discussion</li>
+                        <li><i class="fa-solid fa-circle-check" style="color: var(--accent-cyan);"></i>Complimentary CSR
+                            consultation session with Bhumi</li>
+                    </ul>
+                    <div class="ticket-btn-wrapper">
+                        <select class="city-select-dropdown" id="corp-city-select">
+                            <option value="mumbai">Mumbai — June 20</option>
+                            <option value="chennai">Chennai — June 27</option>
+                            <option value="hyderabad">Hyderabad — July 17</option>
+                        </select>
+                        <button onclick="bookSelectTicket('corp')" class="btn btn-primary"
+                            style="background: linear-gradient(135deg, #00b3ff 0%, var(--primary-blue) 100%); box-shadow: 0 4px 15px rgba(0, 179, 255, 0.2);">Register
+                            as Corporate</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Agenda & Timeline -->
+    <section class="section" id="agenda"
+        style="background: var(--bg-dark-secondary); border-top: 1px solid var(--border-color);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Agenda</span>
+                <h2 class="section-title">Event Flow & Sessions</h2>
+                <p>Packed with learning, networking, and practical toolkits. Here is what your day at Volcon+ looks
+                    like.</p>
+            </div>
+
+            <div class="agenda-timeline">
+                <div class="agenda-item">
+                    <div class="agenda-time">09:30 AM — 10:00 AM</div>
+                    <h3 class="agenda-title">Registration & Morning Coffee</h3>
+                    <p class="agenda-desc">Collect your conference passes, event guides, and GDD welcome toolkits.
+                        Connect with fellow delegates.</p>
+                </div>
+                <div class="agenda-item">
+                    <div class="agenda-time">10:00 AM — 01:00 PM</div>
+                    <h3 class="agenda-title">Morning Session: Asia Lightning Talks</h3>
+                    <p class="agenda-desc"><strong style="color: var(--accent-yellow);">Powered by Good Deeds
+                            Day.</strong> Fast-paced 15-minute lightning talks from inspiring voices across India and
+                        Asia that challenge, provoke, and mobilize social initiatives.</p>
+                </div>
+                <div class="agenda-item">
+                    <div class="agenda-time">01:00 PM — 02:00 PM</div>
+                    <h3 class="agenda-title">Networking Lunch</h3>
+                    <p class="agenda-desc">Enjoy a curated buffet lunch with dedicated zones to network with NGOs, CSR
+                        leaders, and social impact consultants.</p>
+                </div>
+                <div class="agenda-item">
+                    <div class="agenda-time">02:00 PM — 05:00 PM</div>
+                    <h3 class="agenda-title">Afternoon Workshop: Good Deeds Day Action</h3>
+                    <p class="agenda-desc">A hands-on, collaborative experience to map, design, and execute regional
+                        volunteering campaigns. Explore how your organisation can activate GDD to amplify community
+                        impact.</p>
+                </div>
+                <div class="agenda-item" style="margin-bottom: 0;">
+                    <div class="agenda-time">05:00 PM — 05:30 PM</div>
+                    <h3 class="agenda-title">Closing & Action Commitments</h3>
+                    <p class="agenda-desc">Wrap-up session to consolidate regional volunteer targets and announce
+                        localized support grants for selected initiatives.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQs Section -->
+    <section class="section" id="faqs" style="border-top: 1px solid var(--border-color);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Got Questions?</span>
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p>Here are answers to the most common queries regarding registration, policies, and ticketing.</p>
+            </div>
+
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>How many representatives from one organization can register?</span>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        To ensure diverse participation, a maximum of 2 participants can register from any single
+                        organization (whether an NGO, corporate foundation, college, or trust). Additional registrations
+                        will be canceled.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>Is the registration ticket refundable?</span>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        No, all ticket purchases are non-refundable. However, you can substitute a delegate from your
+                        own organization by notifying us at least 7 days before the event starts.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>Is travel and accommodation provided?</span>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Volcon+ registrations cover conference access, toolkit resources, and lunch. Travel and lodging
+                        must be arranged by the participants. Partial travel support is available for selected
+                        outstation NGO delegates (details will be shared post-confirmation).
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>What is Good Deeds Day?</span>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Good Deeds Day is a global movement that unites people from over 100 countries to do good deeds
+                        and volunteer. The Volcon+ afternoon workshop offers a dedicated toolkit mapping how
+                        organizations can run successful GDD actions in India.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>How do I contact support?</span>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        You can email the event organizing team at volcon@bhumi.ngo for queries regarding bulk bookings,
+                        custom invoices, sponsorship opportunities, or speaker selections.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <a href="#" class="logo-wrapper">
+                    <img src="images/volcon_logo.png" alt="Volcon Logo" class="logo-img">
+                    <span class="logo-text">Volcon<span class="logo-plus">+</span></span>
+                </a>
+                <p>
+                    Volcon is India’s largest Volunteering conference. The event aims to unleash the spirit of
+                    volunteerism by bringing together NGOs, Corporates, Intermediaries, and other agencies.
+                </p>
+            </div>
+            <!-- <div>
+                <h3 class="footer-title">Useful Links</h3>
+                <ul class="footer-links">
+                    <li><a href="https://volcon.in/#about" target="_blank">About Main Volcon</a></li>
+                    <li><a href="https://volcon.in/faq/" target="_blank">Flagship FAQ</a></li>
+                    <li><a href="https://volcon.in/index.php/termsandconditions/" target="_blank">Terms & Conditions</a>
+                    </li>
+                </ul>
+            </div>
+            <div> -->
+            <h3 class="footer-title">Contact & Support</h3>
+            <ul class="footer-contact">
+                <li><i class="fa-solid fa-envelope"></i> volcon@bhumi.ngo</li>
+
+            </ul>
+        </div>
+        </div>
+        <div class="container footer-bottom">
+
+            <div class="social-links">
+                <a href="https://www.facebook.com/VolConIndia/" class="social-link" target="_blank"><i
+                        class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://x.com/VolConIndia" class="social-link" target="_blank"><i
+                        class="fa-brands fa-twitter"></i></a>
+                <a href="https://in.linkedin.com/showcase/volconindia/" class="social-link" target="_blank"><i
+                        class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://www.instagram.com/volconindia/?hl=en" class="social-link" target="_blank"><i
+                        class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Ticket Booking Iframe Modal -->
+    <div class="modal" id="booking-modal">
+        <div class="modal-overlay" onclick="closeBookingModal()"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title" id="modal-event-title">Book Tickets</h3>
+                <button class="modal-close" onclick="closeBookingModal()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <iframe id="booking-iframe" class="modal-iframe" src="" frameborder="0"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- Page Scripts -->
+    <script>
+        // Townscript Booking Widget Mapping
+        const bookingWidgets = {
+            mumbai: "https://www.townscript.com/v2/widget/volcon-2026-mumbai-031242/booking",
+            chennai: "https://www.townscript.com/v2/widget/volcon-2026-chennai-313233/booking",
+            hyderabad: "https://www.townscript.com/v2/widget/volcon-2026-hyderabad-421204/booking"
+        };
+
+        const cityTitles = {
+            mumbai: "Volcon+ Mumbai — June 20",
+            chennai: "Volcon+ Chennai — June 27",
+            hyderabad: "Volcon+ Hyderabad — July 17"
+        };
+
+        // Scroll event for Header
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+
+            // Highlight Active Link
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('.nav-link');
+
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (pageYOffset >= (sectionTop - 150)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href').slice(1) === current) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // Mobile Menu Drawer Toggle
+        const mobileToggle = document.getElementById('mobile-toggle');
+        const navMenu = document.getElementById('nav-menu');
+
+        mobileToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            const icon = mobileToggle.querySelector('i');
+            if (navMenu.classList.contains('active')) {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-xmark');
+            } else {
+                icon.classList.remove('fa-xmark');
+                icon.classList.add('fa-bars');
+            }
+        });
+
+        function closeMenu() {
+            navMenu.classList.remove('active');
+            const icon = mobileToggle.querySelector('i');
+            icon.classList.remove('fa-xmark');
+            icon.classList.add('fa-bars');
+        }
+
+        // Toggle FAQ Accordions
+        function toggleFaq(element) {
+            const item = element.parentElement;
+            const items = document.querySelectorAll('.faq-item');
+
+            items.forEach(i => {
+                if (i !== item) {
+                    i.classList.remove('active');
+                }
+            });
+
+            item.classList.toggle('active');
+        }
+
+        // Open Booking Modal for a specific City
+        function openBookingModal(cityKey) {
+            const widgetUrl = bookingWidgets[cityKey];
+            const title = cityTitles[cityKey];
+
+            if (widgetUrl) {
+                document.getElementById('booking-iframe').src = widgetUrl;
+                document.getElementById('modal-event-title').textContent = `Book Tickets — ${title}`;
+                document.getElementById('booking-modal').classList.add('active');
+                document.body.style.overflow = 'hidden'; // Lock background scroll
+            }
+        }
+
+        // Close Booking Modal
+        function closeBookingModal() {
+            document.getElementById('booking-modal').classList.remove('active');
+            document.getElementById('booking-iframe').src = "";
+            document.body.style.overflow = 'auto'; // Restore background scroll
+        }
+
+        // Book selected ticket from NGO / Corporate Cards
+        function bookSelectTicket(category) {
+            let selectId = category === 'ngo' ? 'ngo-city-select' : 'corp-city-select';
+            const cityKey = document.getElementById(selectId).value;
+            openBookingModal(cityKey);
+        }
+    </script>
+</body>
+
+</html>
