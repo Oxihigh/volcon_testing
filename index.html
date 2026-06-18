@@ -4,13 +4,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Volcon+ | Powered by Good Deeds Day</title>
+    <!-- Prevent caching on mobile/desktop browsers -->
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
+    <title>VolCon+ | Powered by Good Deeds Day</title>
     <meta name="description"
-        content="Volcon+ is a high-energy gathering of changemakers, volunteer leaders, and visionaries from across India and Asia. Together, we’ll spark bold ideas, build meaningful connections, and co-create fresh approaches to resilient, inclusive communities—all powered by volunteering.">
+        content="VolCon+ is a high-energy gathering of changemakers, volunteer leaders, and visionaries from across India and Asia. Together, we’ll spark bold ideas, build meaningful connections, and co-create fresh approaches to resilient, inclusive communities—all powered by volunteering.">
     <link rel="icon" href="https://volcon.in/wp-content/uploads/2023/08/cropped-volcon_logo-32x32.png" sizes="32x32" />
 
-    <!-- External stylesheet -->
-    <link rel="stylesheet" href="index.css">
+    <!-- External stylesheet with cache buster -->
+    <link rel="stylesheet" href="index.css?v=1.0.3">
 
     <!-- FontAwesome for icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -27,8 +31,8 @@
     <header id="header">
         <div class="container nav-container">
             <a href="#" class="logo-wrapper">
-                <img src="images/volcon_logo.png" alt="Volcon Logo" class="logo-img">
-                <span class="logo-text">Volcon<span class="logo-plus">+</span></span>
+                <img src="images/volcon_logo.png" alt="VolCon Logo" class="logo-img">
+                <span class="logo-text">VolCon<span class="logo-plus">+</span></span>
             </a>
 
             <ul class="nav-menu" id="nav-menu">
@@ -36,7 +40,7 @@
                 <li><a href="#about" class="nav-link" onclick="closeMenu()">About</a></li>
                 <li><a href="#cities" class="nav-link" onclick="closeMenu()">Cities</a></li>
                 <li><a href="#tickets" class="nav-link" onclick="closeMenu()">Tickets</a></li>
-                <li><a href="#agenda" class="nav-link" onclick="closeMenu()">Agenda</a></li>
+                <li><a href="#speakers" class="nav-link" onclick="closeMenu()">Speaker Application</a></li>
                 <li><a href="#faqs" class="nav-link" onclick="closeMenu()">FAQs</a></li>
                 <li><a href="#tickets" class="btn btn-primary" onclick="closeMenu()">Register</a></li>
             </ul>
@@ -54,7 +58,7 @@
                 <div class="hero-tag">
                     <i class="fa-solid fa-sparkles"></i> The Road to <span>I Y V 2026</span>
                 </div>
-                <h1>Volcon<span class="logo-plus">+</span> <br><span class="plus-gradient">Is Back</span></h1>
+                <h1>VolCon<span class="logo-plus">+</span> <br><span class="plus-gradient">Is Back</span></h1>
                 <p>
                     A high-energy gathering of changemakers, volunteer leaders, and visionaries from across India and
                     Asia. Together, we’ll spark bold ideas, build meaningful connections, and co-create fresh approaches
@@ -66,18 +70,18 @@
                 </div>
             </div>
             <div class="hero-visual">
-                <img src="images/volcon_plus_hero.png" alt="Volcon+ Logo" class="hero-logo-img">
+                <img src="images/volcon_plus_hero.png" alt="VolCon+ Logo" class="hero-logo-img">
             </div>
         </div>
     </section>
 
-    <!-- Bangalore Flagship vs Volcon+ Section -->
+    <!-- Bangalore Flagship vs VolCon+ Section -->
     <section class="section" id="about" style="border-top: 1px solid var(--border-color);">
         <div class="container">
             <div class="section-header">
-                <span class="section-subtitle">Understanding Volcon</span>
+                <span class="section-subtitle">Understanding VolCon</span>
                 <h2 class="section-title">One Movement, Two Formats</h2>
-                <p>Volcon expands the conversation on volunteering across India. See how our national flagship and
+                <p>VolCon expands the conversation on volunteering across India. See how our national flagship and
                     regional events compare.</p>
             </div>
 
@@ -85,7 +89,7 @@
                 <!-- Flagship Card -->
                 <div class="about-card">
                     <span class="card-badge" style="background: var(--primary-blue);">Flagship</span>
-                    <h3><i class="fa-solid fa-building-ngo"></i> Volcon</h3>
+                    <h3><i class="fa-solid fa-building-ngo"></i> VolCon</h3>
                     <p>
                         Our flagship event stands as India's largest volunteering conference. A
                         multi-day national summit bringing together stakeholders from all over Asia.
@@ -98,19 +102,19 @@
                     </ul>
                 </div>
 
-                <!-- Volcon+ Card -->
+                <!-- VolCon+ Card -->
                 <div class="about-card featured">
                     <span class="card-badge">Edition</span>
-                    <h3><i class="fa-solid fa-location-crosshairs"></i> Volcon+ Regional</h3>
+                    <h3><i class="fa-solid fa-location-crosshairs"></i> VolCon+ Regional</h3>
                     <p>
-                        A high-energy, localized mini-version of Volcon designed to spark ideas and mobilize
+                        A high-energy, localized mini-version of VolCon designed to spark ideas and mobilize
                         changemakers directly inside regional tier cities throughout the year.
                     </p>
                     <ul class="features-list">
                         <li><i class="fa-solid fa-circle-check" style="color: var(--accent-yellow);"></i> Curated 1-Day
                             Intensive Session</li>
-                        <li><i class="fa-solid fa-circle-check" style="color: var(--accent-yellow);"></i> Morning
-                            lightning talks & Afternoon workshops</li>
+                        <li><i class="fa-solid fa-circle-check" style="color: var(--accent-yellow);"></i> Panel
+                            discussions, lightning talks & workshops</li>
                         <li><i class="fa-solid fa-circle-check" style="color: var(--accent-yellow);"></i> Powered by
                             Good Deeds Day (GDD)</li>
                         <li><i class="fa-solid fa-circle-check" style="color: var(--accent-yellow);"></i> Intense
@@ -121,6 +125,19 @@
         </div>
     </section>
 
+    <!-- Sponsor CTA Section -->
+    <!-- <section class="sponsor-cta-section">
+        <div class="container">
+            <div class="sponsor-cta-box">
+                <div class="sponsor-cta-text">
+                    <i class="fa-solid fa-handshake-angle sponsor-icon"></i>
+                    <p>Become a VolCon sponsor and champion India’s volunteering movement.</p>
+                </div>
+                <a href="#" class="btn btn-accent btn-small-sponsor">Become a Sponsor</a>
+            </div>
+        </div>
+    </section> -->
+
     <!-- Highlight Cities Section -->
     <section class="section" id="cities"
         style="background: var(--bg-dark-secondary); border-top: 1px solid var(--border-color);">
@@ -128,7 +145,7 @@
         <div class="container">
             <div class="section-header">
                 <span class="section-subtitle">Roadshow Cities</span>
-                <h2 class="section-title">Volcon+ Tour Calendar</h2>
+                <h2 class="section-title">VolCon+ Tour Calendar</h2>
                 <p>Bringing the spirit of volunteering directly to your city. Select your nearest location to view
                     details and book your spots.</p>
             </div>
@@ -141,20 +158,44 @@
                         <i class="fa-solid fa-calendar"></i>
                         <div>
                             <span>Saturday, June 20, 2026</span>
-                            <p>9:30 AM – 5:30 PM</p>
+                            <p>9:00 AM – 3:30 PM</p>
                         </div>
                     </div>
                     <div class="city-info-item">
                         <i class="fa-solid fa-location-dot"></i>
                         <div>
-                            <span>Parle, Vile Parle</span>
+                            <span>Ville Parle</span>
                             <p>Mumbai, Maharashtra</p>
                         </div>
                     </div>
                     <div class="city-actions">
-                        <a href="https://maps.google.com/?q=Vile+Parle+Mumbai" target="_blank"
+                        <a href="https://maps.google.com/?q=Ville+Parle+Mumbai" target="_blank"
                             class="btn btn-outline"><i class="fa-solid fa-map"></i> Maps</a>
                         <button onclick="openBookingModal('mumbai')" class="btn btn-primary">Register</button>
+                    </div>
+                </div>
+
+                <!-- Patna -->
+                <div class="city-card">
+                    <div class="city-name">Patna</div>
+                    <div class="city-info-item">
+                        <i class="fa-solid fa-calendar"></i>
+                        <div>
+                            <span>Wednesday, June 24, 2026</span>
+                            <p>10:00 AM – 4:00 PM</p>
+                        </div>
+                    </div>
+                    <div class="city-info-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <span>Chandragupta Institute of Management Patna (CIMP)</span>
+                            <p>Patna, Bihar</p>
+                        </div>
+                    </div>
+                    <div class="city-actions">
+                        <a href="https://maps.google.com/?q=Chandragupt+Institute+of+Management+Patna" target="_blank"
+                            class="btn btn-outline"><i class="fa-solid fa-map"></i> Maps</a>
+                        <button onclick="openBookingModal('patna')" class="btn btn-primary">Register</button>
                     </div>
                 </div>
 
@@ -165,7 +206,7 @@
                         <i class="fa-solid fa-calendar"></i>
                         <div>
                             <span>Saturday, June 27, 2026</span>
-                            <p>9:30 AM – 5:30 PM</p>
+                            <p>9:00 AM – 2:00 PM</p>
                         </div>
                     </div>
                     <div class="city-info-item">
@@ -188,33 +229,22 @@
                     <div class="city-info-item">
                         <i class="fa-solid fa-calendar"></i>
                         <div>
-                            <span>Friday, July 17, 2026</span>
-                            <p>9:30 AM – 5:30 PM</p>
+                            <span>Friday, July 24, 2026</span>
+                            <p>12:00 PM – 6:00 PM</p>
                         </div>
                     </div>
                     <div class="city-info-item">
                         <i class="fa-solid fa-location-dot"></i>
                         <div>
-                            <span>Salesforce Office</span>
+                            <span>Gachibowli</span>
                             <p>Hyderabad, Telangana</p>
                         </div>
                     </div>
                     <div class="city-actions">
-                        <a href="https://maps.google.com/?q=Salesforce+Office+Hyderabad" target="_blank"
+                        <a href="https://maps.google.com/?q=Gachibowli+Hyderabad" target="_blank"
                             class="btn btn-outline"><i class="fa-solid fa-map"></i> Maps</a>
                         <button onclick="openBookingModal('hyderabad')" class="btn btn-primary">Register</button>
                     </div>
-                </div>
-
-                <!-- Patna (Placeholder/Coming Soon) -->
-                <div class="city-card placeholder">
-                    <i class="fa-solid fa-clock-rotate-left"></i>
-                    <div class="city-name"
-                        style="background: none; -webkit-text-fill-color: var(--text-muted); color: var(--text-muted);">
-                        Patna</div>
-                    <p style="color: var(--text-muted); font-size: 0.95rem; max-width: 250px;">
-                        Dates, venue, and registration links for Patna edition will be announced soon. Stay tuned!
-                    </p>
                 </div>
             </div>
         </div>
@@ -237,7 +267,7 @@
                         <div class="ticket-type">NGO Category</div>
                         <h3 class="ticket-title">NGO Delegate Pass</h3>
                         <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.5rem;">
-                            For NGOs, social enterprises, student clubs, and volunteer managers.
+                            For NGOs, social enterprises, student clubs, and volunteer managers / volunteer leaders.
                         </p>
                     </div>
                     <ul class="ticket-features">
@@ -247,14 +277,15 @@
                             workshops</li>
                         <li><i class="fa-solid fa-circle-check"></i> Networking lunch & collaborative ecosystem
                             networking slots</li>
-                        <li><i class="fa-solid fa-circle-check"></i> Good Deeds Day campaign toolkit & regional launch
-                            guide</li>
+                        <!-- <li><i class="fa-solid fa-circle-check"></i> Good Deeds Day campaign toolkit & regional launch
+                            guide</li> -->
                     </ul>
                     <div class="ticket-btn-wrapper">
                         <select class="city-select-dropdown" id="ngo-city-select">
                             <option value="mumbai">Mumbai — June 20</option>
+                            <option value="patna">Patna — June 24</option>
                             <option value="chennai">Chennai — June 27</option>
-                            <option value="hyderabad">Hyderabad — July 17</option>
+                            <option value="hyderabad">Hyderabad — July 24</option>
                         </select>
                         <button onclick="bookSelectTicket('ngo')" class="btn btn-accent btn-primary"
                             style="background: linear-gradient(135deg, var(--accent-yellow) 0%, #ff8c00 100%);">Register
@@ -272,20 +303,21 @@
                         </p>
                     </div>
                     <ul class="ticket-features">
-                        <li><i class="fa-solid fa-circle-check" style="color: var(--accent-cyan);"></i> Premium seating
-                            for Morning Talks</li>
-                        <li><i class="fa-solid fa-circle-check" style="color: var(--accent-cyan);"></i> Entry to
-                            Corporate volunteering alignment track</li>
+                        <li><i class="fa-solid fa-circle-check" style="color: var(--accent-cyan);"></i> Access to all
+                            VolCon+ sessions.</li>
+                        <!-- <li><i class="fa-solid fa-circle-check" style="color: var(--accent-cyan);"></i> Entry to
+                            Corporate volunteering alignment track</li> -->
                         <li><i class="fa-solid fa-circle-check" style="color: var(--accent-cyan);"></i> Networking lunch
-                            & roundtable discussion</li>
-                        <li><i class="fa-solid fa-circle-check" style="color: var(--accent-cyan);"></i>Complimentary CSR
-                            consultation session with Bhumi</li>
+                            & Engagement activities</li>
+                        <li><i class="fa-solid fa-circle-check" style="color: var(--accent-cyan);"></i>Complimentary
+                            Volunteering and CSR consultation session with Bhumi</li>
                     </ul>
                     <div class="ticket-btn-wrapper">
                         <select class="city-select-dropdown" id="corp-city-select">
                             <option value="mumbai">Mumbai — June 20</option>
+                            <option value="patna">Patna — June 24</option>
                             <option value="chennai">Chennai — June 27</option>
-                            <option value="hyderabad">Hyderabad — July 17</option>
+                            <option value="hyderabad">Hyderabad — July 24</option>
                         </select>
                         <button onclick="bookSelectTicket('corp')" class="btn btn-primary"
                             style="background: linear-gradient(135deg, #00b3ff 0%, var(--primary-blue) 100%); box-shadow: 0 4px 15px rgba(0, 179, 255, 0.2);">Register
@@ -296,14 +328,51 @@
         </div>
     </section>
 
-    <!-- Agenda & Timeline -->
+    <!-- Speaker Application Section (Replaces Agenda) -->
+    <section class="section" id="speakers"
+        style="background: var(--bg-dark-secondary); border-top: 1px solid var(--border-color);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Join the Stage</span>
+                <h2 class="section-title">Call for Speakers</h2>
+                <p>Are you a volunteer leader, CSR professional, or social changemaker with a story to share? Apply to
+                    be a speaker at VolCon+.</p>
+            </div>
+
+            <div class="speaker-cta-card">
+                <div class="speaker-cta-content">
+                    <h3>Share Your Vision & Impact</h3>
+                    <p>We are looking for inspiring voices to deliver lightning talks and lead interactive workshops
+                        that spark volunteering movements across India.</p>
+                    <ul class="speaker-benefits">
+                        <li><i class="fa-solid fa-circle-check" style="color: var(--accent-yellow);"></i> Present to
+                            nation wide NGOs & CSR leaders</li>
+                        <li><i class="fa-solid fa-circle-check" style="color: var(--accent-yellow);"></i> Network with
+                            top social impact visionaries</li>
+                        <li><i class="fa-solid fa-circle-check" style="color: var(--accent-yellow);"></i> Amplify your
+                            cause on a national platform</li>
+                    </ul>
+                    <a href="https://form.jotform.com/261254228829462?utm_campaign=volconspeaker&utm_medium=jotform&utm_source=email"
+                        target="_blank" class="btn btn-accent speaker-btn">
+                        Apply as a Speaker <i class="fa-solid fa-arrow-right" style="margin-left: 0.5rem;"></i>
+                    </a>
+                </div>
+                <div class="speaker-cta-visual">
+                    <i class="fa-solid fa-microphone-lines"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hidden Agenda & Timeline (Commented for future use) -->
+    <!--
     <section class="section" id="agenda"
         style="background: var(--bg-dark-secondary); border-top: 1px solid var(--border-color);">
         <div class="container">
             <div class="section-header">
                 <span class="section-subtitle">Agenda</span>
                 <h2 class="section-title">Event Flow & Sessions</h2>
-                <p>Packed with learning, networking, and practical toolkits. Here is what your day at Volcon+ looks
+                <p>Packed with learning, networking, and practical toolkits. Here is what your day at VolCon+ looks
                     like.</p>
             </div>
 
@@ -343,6 +412,7 @@
             </div>
         </div>
     </section>
+    -->
 
     <!-- FAQs Section -->
     <section class="section" id="faqs" style="border-top: 1px solid var(--border-color);">
@@ -383,9 +453,10 @@
                         <span class="faq-icon">+</span>
                     </div>
                     <div class="faq-answer">
-                        Volcon+ registrations cover conference access, toolkit resources, and lunch. Travel and lodging
-                        must be arranged by the participants. Partial travel support is available for selected
-                        outstation NGO delegates (details will be shared post-confirmation).
+                        VolCon+ registrations cover conference access, toolkit resources, and lunch. Travel and lodging
+                        must be arranged by the participants. Partial travel support is available only for approved
+                        VolCon+ scholars. <a href="https://go.bhumi.ngo/volconplus_scholarship" target="_blank">Apply
+                            for a scholarship here</a>.
                     </div>
                 </div>
 
@@ -396,7 +467,7 @@
                     </div>
                     <div class="faq-answer">
                         Good Deeds Day is a global movement that unites people from over 100 countries to do good deeds
-                        and volunteer. The Volcon+ afternoon workshop offers a dedicated toolkit mapping how
+                        and volunteer. The VolCon+ afternoon workshop offers a dedicated toolkit mapping how
                         organizations can run successful GDD actions in India.
                     </div>
                 </div>
@@ -407,7 +478,7 @@
                         <span class="faq-icon">+</span>
                     </div>
                     <div class="faq-answer">
-                        You can email the event organizing team at volcon@bhumi.ngo for queries regarding bulk bookings,
+                        You can email the event organizing team at info@volcon.in for queries regarding bulk bookings,
                         custom invoices, sponsorship opportunities, or speaker selections.
                     </div>
                 </div>
@@ -420,18 +491,18 @@
         <div class="container footer-grid">
             <div class="footer-about">
                 <a href="#" class="logo-wrapper">
-                    <img src="images/volcon_logo.png" alt="Volcon Logo" class="logo-img">
-                    <span class="logo-text">Volcon<span class="logo-plus">+</span></span>
+                    <img src="images/volcon_logo.png" alt="VolCon Logo" class="logo-img">
+                    <span class="logo-text">VolCon<span class="logo-plus">+</span></span>
                 </a>
                 <p>
-                    Volcon is India’s largest Volunteering conference. The event aims to unleash the spirit of
+                    VolCon is India’s largest Volunteering conference. The event aims to unleash the spirit of
                     volunteerism by bringing together NGOs, Corporates, Intermediaries, and other agencies.
                 </p>
             </div>
             <!-- <div>
                 <h3 class="footer-title">Useful Links</h3>
                 <ul class="footer-links">
-                    <li><a href="https://volcon.in/#about" target="_blank">About Main Volcon</a></li>
+                    <li><a href="https://volcon.in/#about" target="_blank">About Main VolCon</a></li>
                     <li><a href="https://volcon.in/faq/" target="_blank">Flagship FAQ</a></li>
                     <li><a href="https://volcon.in/index.php/termsandconditions/" target="_blank">Terms & Conditions</a>
                     </li>
@@ -440,7 +511,7 @@
             <div> -->
             <h3 class="footer-title">Contact & Support</h3>
             <ul class="footer-contact">
-                <li><i class="fa-solid fa-envelope"></i> volcon@bhumi.ngo</li>
+                <li><i class="fa-solid fa-envelope"></i> info@volcon.in</li>
 
             </ul>
         </div>
@@ -479,14 +550,16 @@
         // Townscript Booking Widget Mapping
         const bookingWidgets = {
             mumbai: "https://www.townscript.com/v2/widget/volcon-2026-mumbai-031242/booking",
+            patna: "https://www.townscript.com/v2/widget/volcon-2026-patna-342044/booking",
             chennai: "https://www.townscript.com/v2/widget/volcon-2026-chennai-313233/booking",
             hyderabad: "https://www.townscript.com/v2/widget/volcon-2026-hyderabad-421204/booking"
         };
 
         const cityTitles = {
-            mumbai: "Volcon+ Mumbai — June 20",
-            chennai: "Volcon+ Chennai — June 27",
-            hyderabad: "Volcon+ Hyderabad — July 17"
+            mumbai: "VolCon+ Mumbai — June 20",
+            patna: "VolCon+ Patna — June 24",
+            chennai: "VolCon+ Chennai — June 27",
+            hyderabad: "VolCon+ Hyderabad — July 24"
         };
 
         // Scroll event for Header
@@ -581,6 +654,15 @@
             let selectId = category === 'ngo' ? 'ngo-city-select' : 'corp-city-select';
             const cityKey = document.getElementById(selectId).value;
             openBookingModal(cityKey);
+        }
+
+        // Unregister any active service workers to prevent cached mobile views
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.getRegistrations().then(function(registrations) {
+                for (let registration of registrations) {
+                    registration.unregister();
+                }
+            });
         }
     </script>
 </body>

@@ -772,6 +772,15 @@ header.scrolled {
     font-size: 0.95rem;
 }
 
+.faq-answer a {
+    color: var(--accent-yellow);
+    text-decoration: underline;
+}
+
+.faq-answer a:hover {
+    color: #ffffff;
+}
+
 .faq-item.active {
     border-color: rgba(23, 86, 160, 0.4);
 }
@@ -1170,5 +1179,153 @@ footer {
 
     .modal-title {
         font-size: 1.1rem;
+    }
+}
+
+/* ==========================================================================
+   New Custom Styles (Sponsor Section & Speaker Section)
+   ========================================================================== */
+
+/* Sponsor CTA Section */
+.sponsor-cta-section {
+    padding: 3rem 0;
+    background: rgba(16, 26, 48, 0.4);
+    border-top: 1px solid var(--border-color);
+    border-bottom: 1px solid var(--border-color);
+    position: relative;
+    z-index: 1;
+}
+
+.sponsor-cta-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1.5rem;
+}
+
+.sponsor-cta-text {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+}
+
+.sponsor-icon {
+    font-size: 1.75rem;
+    color: var(--accent-yellow);
+    filter: drop-shadow(0 0 8px rgba(255, 184, 0, 0.4));
+}
+
+.sponsor-cta-text p {
+    font-size: 1.15rem;
+    font-weight: 500;
+    color: var(--text-light);
+    margin: 0;
+}
+
+.btn-small-sponsor {
+    padding: 0.6rem 1.2rem;
+    font-size: 0.85rem;
+    white-space: nowrap;
+}
+
+/* Speaker CTA Card */
+.speaker-cta-card {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 3rem;
+    background: linear-gradient(135deg, rgba(23, 86, 160, 0.15) 0%, rgba(3, 14, 37, 0.4) 100%);
+    border: 1px solid rgba(23, 86, 160, 0.3);
+    border-radius: 16px;
+    padding: 4rem;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    transition: var(--transition-smooth);
+}
+
+.speaker-cta-card:hover {
+    border-color: rgba(23, 86, 160, 0.5);
+    box-shadow: 0 10px 30px rgba(23, 86, 160, 0.1);
+}
+
+.speaker-cta-content h3 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    background: linear-gradient(135deg, #ffffff 60%, var(--accent-yellow) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.speaker-cta-content p {
+    color: var(--text-muted);
+    margin-bottom: 1.5rem;
+    font-size: 1.1rem;
+}
+
+.speaker-benefits {
+    list-style: none;
+    margin-bottom: 2.5rem;
+}
+
+.speaker-benefits li {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.75rem;
+    color: var(--text-light);
+}
+
+.speaker-benefits li i {
+    color: var(--accent-yellow);
+}
+
+.speaker-cta-visual {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 8rem;
+    color: rgba(255, 184, 0, 0.1);
+    position: relative;
+}
+
+.speaker-cta-visual::after {
+    content: '';
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    background: var(--accent-yellow);
+    filter: blur(80px);
+    opacity: 0.15;
+    pointer-events: none;
+}
+
+/* Responsiveness for Sponsor and Speaker CTAs */
+@media (max-width: 768px) {
+    .sponsor-cta-box {
+        flex-direction: column;
+        text-align: center;
+        justify-content: center;
+    }
+    .sponsor-cta-text {
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+    .sponsor-cta-text p {
+        font-size: 1rem;
+    }
+    .btn-small-sponsor {
+        width: 100%;
+    }
+
+    .speaker-cta-card {
+        grid-template-columns: 1fr;
+        padding: 2.5rem;
+        gap: 2rem;
+    }
+    .speaker-cta-visual {
+        display: none;
     }
 }
